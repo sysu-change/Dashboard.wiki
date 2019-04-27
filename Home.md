@@ -11,6 +11,13 @@ wiki是在开发阶段着重使用的资料，主要用于开发者之间进行�
  - 在测试过程中，发现了较大bug的，可以填写在[wiki-bug管理](https://github.com/sysu-change/Dashboard/wiki/bug%E7%AE%A1%E7%90%86)上  
  - 填写文档时有疑惑的地方，可参考[往年优秀项目](https://sysu-swsad.github.io/swad-guide/00-project-intro)以及[项目模板](https://sysu-swsad.github.io/dashboard/)中的要求   
 
+### 后端
+ - 后端完成api后，可在[postman](https://www.getpostman.com/)上面进行测试
+ - 完成第一次迭代后，需要补充一个部署/运行的指南，使得前端能更容易地运行后端代码
+
+### 前端
+ - 运行测试前端代码时，先从github上将后端代码pull下来，根据指南运行
+
 ### 产品经理   
  - 产品经理根据任务，设计产品，用例，领域，状态，功能模型（辅助工具还在寻找中），发布在[wiki-需求管理](https://github.com/sysu-change/Dashboard/wiki/%E9%9C%80%E6%B1%82%E7%AE%A1%E7%90%86)上
  - 产品经理在完成任务时，还需要将相应的资料，图表填写在需求规格说明书中，具体包括[Usecase Diagram（用例图）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Usecase_Diagram.md)，[Use Cases（用例+活动图）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Use_Cases.md)，[Domain Model（状态模型）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Domain_Model.md)，[State Model（状态模型）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/State_Model.md)，[System Sequence Diagram（功能模型）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/System_Sequence_Diagram.md)，[Supplementary Requirements（补充需求）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Supplementary_Requirements.md)  
