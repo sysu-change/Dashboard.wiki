@@ -12,10 +12,12 @@
  - 填写文档时有疑惑的地方，可参考[往年优秀项目](https://sysu-swsad.github.io/swad-guide/00-project-intro)以及[项目模板](https://sysu-swsad.github.io/dashboard/)中的要求   
 
 ### 后端
+ - [后端代码](https://github.com/sysu-change/backend)
  - 后端完成api后，可在[postman](https://www.getpostman.com/)上面进行测试
  - 完成第一次迭代后，需要补充一个部署/运行的指南，使得前端能更容易地运行后端代码
 
 ### 前端
+ - [前端代码](https://github.com/sysu-change/Frontend)
  - 运行测试前端代码时，先从github上将后端代码pull下来，根据指南运行
 
 ### 产品经理   
