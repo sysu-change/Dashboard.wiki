@@ -3,7 +3,7 @@
  - 项目经理在[看板](https://github.com/orgs/sysu-change/projects)发布任务（当然群里面也会通知），主要发布给UI设计师，产品经理，前后端架构师
  - 当完成某些任务或取得进展，可以写在看板上，参考[往届项目看板](https://github.com/orgs/rookies-sysu/projects?query=is%3Aclosed)  
  - 需要在[X4](https://github.com/sysu-change/Dashboard/tree/master/record_documents)中写一点技术报告（自己创建md文件push上去），在[X5](https://github.com/sysu-change/Dashboard/tree/master/record_documents)中写个人的final report，另外还需要在[X3 auditing-records](https://github.com/sysu-change/Dashboard/blob/master/record_documents/auditing_records.md)中写下审计记录（审计其他同学的项目，并在该项目中提交审计的issue，具体见[这里](https://sysu-swsad.github.io/dashboard/x3-auditing)）  
-
+ - 在测试过程中，发现了较大bug的，可以填写在[wiki-bug管理](https://github.com/sysu-change/Dashboard/wiki/bug%E7%AE%A1%E7%90%86)上  
  - 填写文档时有疑惑的地方，可参考[往年优秀项目](https://sysu-swsad.github.io/swad-guide/00-project-intro)以及[项目模板](https://sysu-swsad.github.io/dashboard/)中的要求   
 
 ### 产品经理   
