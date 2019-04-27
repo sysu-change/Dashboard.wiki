@@ -2,6 +2,7 @@
 ### 所有人
  - 项目经理在[看板](https://github.com/orgs/sysu-change/projects)发布任务（当然群里面也会通知），主要发布给UI设计师，产品经理，前后端架构师。
  - 当完成某些任务或取得进展，可以写在看板上，参考[往届项目看板](https://github.com/orgs/rookies-sysu/projects?query=is%3Aclosed)  
+ - 填写文档时有疑惑的地方，可参考[往年优秀项目](https://sysu-swsad.github.io/swad-guide/00-project-intro)  
 
 ### 产品经理   
  - 产品经理根据任务，设计产品，用例，领域，状态，功能模型（辅助工具还在寻找中），发布在[wiki-需求管理](https://github.com/sysu-change/Dashboard/wiki/%E9%9C%80%E6%B1%82%E7%AE%A1%E7%90%86)上。
@@ -10,6 +11,7 @@
 
 ### 架构师
  - 架构师拿到任务后，需要细化任务，然后在小组里分配任务（在分配给程序员任务时，也需要写在[看板](https://github.com/orgs/sysu-change/projects)上面），架构师根据产品经理设计的用例，设计出类，api和数据库（辅助工具还在寻找中），api的添加，数据库的修改需要体现在[eolinker](https://www.eolinker.com)上面。设计的架构需要发布在[wiki-架构管理](https://github.com/sysu-change/Dashboard/wiki/%E6%9E%B6%E6%9E%84%E7%AE%A1%E7%90%86)上。
+ - 架构师在完成任务时，还需要将相应的资料，图表填写在设计说明书等文档中，具体包括[7.2 Database design（数据库设计）](https://github.com/sysu-change/Dashboard/blob/master/design/Database.md)，[7.3 Interface API design（接口 API 设计）](https://github.com/sysu-change/Dashboard/blob/master/design/API.md)，[7.4 Architecture design（架构设计）](https://github.com/sysu-change/Dashboard/blob/master/design/Architecture.md)，[7.5 Usecase design（用例设计）](https://github.com/sysu-change/Dashboard/blob/master/design/Usecase.md)，[8.3 架构设计、详细设计（BCE方法）到应用程序框架映射指南](https://github.com/sysu-change/Dashboard/blob/master/specification/BCE.md)，[8.4 部署说明](https://github.com/sysu-change/Dashboard/blob/master/specification/deploy.md)  
 
 ### UI
  - UI设计师推荐使用[xiaopiu](https://www.xiaopiu.com)辅助UI设计。   
