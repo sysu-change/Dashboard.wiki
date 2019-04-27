@@ -12,6 +12,7 @@
 ### 架构师
  - 架构师拿到任务后，需要细化任务，然后在小组里分配任务（在分配给程序员任务时，也需要写在[看板](https://github.com/orgs/sysu-change/projects)上面），架构师根据产品经理设计的用例，设计出类，api和数据库（辅助工具还在寻找中），api的添加，数据库的修改需要体现在[eolinker](https://www.eolinker.com)上面。设计的架构需要发布在[wiki-架构管理](https://github.com/sysu-change/Dashboard/wiki/%E6%9E%B6%E6%9E%84%E7%AE%A1%E7%90%86)上。
  - 架构师在完成任务时，还需要将相应的资料，图表填写在设计说明书等文档中，具体包括[7.2 Database design（数据库设计）](https://github.com/sysu-change/Dashboard/blob/master/design/Database.md)，[7.3 Interface API design（接口 API 设计）](https://github.com/sysu-change/Dashboard/blob/master/design/API.md)，[7.4 Architecture design（架构设计）](https://github.com/sysu-change/Dashboard/blob/master/design/Architecture.md)，[7.5 Usecase design（用例设计）](https://github.com/sysu-change/Dashboard/blob/master/design/Usecase.md)，[8.3 架构设计、详细设计（BCE方法）到应用程序框架映射指南](https://github.com/sysu-change/Dashboard/blob/master/specification/BCE.md)，[8.4 部署说明](https://github.com/sysu-change/Dashboard/blob/master/specification/deploy.md)  
+ - 关于整个项目，架构师还需要填写[8.2 REST API 设计规范](https://github.com/sysu-change/Dashboard/blob/master/specification/API_specification.md)
 
 ### UI
  - UI设计师推荐使用[xiaopiu](https://www.xiaopiu.com)辅助UI设计。   
