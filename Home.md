@@ -1,9 +1,11 @@
 ## 项目指导
-### for all
- - 项目经理在[看板](https://github.com/orgs/sysu-change/projects)发布任务（当然群里面也会通知），主要发布给UI设计师，产品经理，前后端架构师。    
+### 所有人
+ - 项目经理在[看板](https://github.com/orgs/sysu-change/projects)发布任务（当然群里面也会通知），主要发布给UI设计师，产品经理，前后端架构师。
+ - 当完成某些任务或取得进展，可以写在看板上，参考[往届项目看板](https://github.com/orgs/rookies-sysu/projects?query=is%3Aclosed)  
 
 ### 产品经理   
- - 产品经理根据任务，设计产品，用例，功能模型（辅助工具还在寻找中），发布在[wiki-需求管理](https://github.com/sysu-change/Dashboard/wiki/%E9%9C%80%E6%B1%82%E7%AE%A1%E7%90%86)上。
+ - 产品经理根据任务，设计产品，用例，领域，状态，功能模型（辅助工具还在寻找中），发布在[wiki-需求管理](https://github.com/sysu-change/Dashboard/wiki/%E9%9C%80%E6%B1%82%E7%AE%A1%E7%90%86)上。
+ - 产品经理在完成任务时，还需要将相应的资料，图表填写在需求规格说明书中，具体包括[6.1 Usecase Diagram（用例图）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Usecase_Diagram.md)，[6.2 Use Cases（用例+活动图）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Use_Cases.md)，[6.3 Domain Model（状态模型）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Domain_Model.md)，[6.4 State Model（状态模型）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/State_Model.md)，[6.5 System Sequence Diagram（功能模型）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/System_Sequence_Diagram.md)，[6.6 Supplementary Requirements（补充需求）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Supplementary_Requirements.md)
 
 ### 架构师
  - 架构师拿到任务后，需要细化任务，然后在小组里分配任务（在分配给程序员任务时，也需要写在[看板](https://github.com/orgs/sysu-change/projects)上面），架构师根据产品经理设计的用例，设计出类，api和数据库（辅助工具还在寻找中），api的添加，数据库的修改需要体现在[eolinker](https://www.eolinker.com)上面。设计的架构需要发布在[wiki-架构管理](https://github.com/sysu-change/Dashboard/wiki/%E6%9E%B6%E6%9E%84%E7%AE%A1%E7%90%86)上。
