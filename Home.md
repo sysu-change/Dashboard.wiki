@@ -23,6 +23,7 @@
 ### 测试
  - 测试人员的测试用例和计划需要发布在[wiki-测试管理](https://github.com/sysu-change/Dashboard/wiki/%E6%B5%8B%E8%AF%95%E7%AE%A1%E7%90%86)（测试的设计模板可以参考[eolinker](https://www.eolinker.com)上的样例）  
  - 测试在完成任务时，还需要将测试方案，测试报告填写在[测试文档](https://github.com/sysu-change/Dashboard/tree/master/test)中（自己创建文件然后push）。可以参考[往届项目的测试](https://baoleme.github.io/Dashboard/)
+ - 在测试过程中，发现了较大bug的，可以填写在[wiki-bug管理](https://github.com/sysu-change/Dashboard/wiki/bug%E7%AE%A1%E7%90%86)上  
 
 
 ## 参考
