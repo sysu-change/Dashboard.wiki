@@ -1,4 +1,4 @@
-## 项目流程
+## 项目指导
 
  - 项目经理在[看板](https://github.com/orgs/sysu-change/projects)发布任务（当然群里面也会通知），主要发布给UI设计师，产品经理，前后端架构师。  
  - 产品经理根据任务，设计产品，用例，功能模型（辅助工具还在寻找中），发布在[wiki-需求管理](https://github.com/sysu-change/Dashboard/wiki/%E9%9C%80%E6%B1%82%E7%AE%A1%E7%90%86)上。
