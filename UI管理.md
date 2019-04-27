@@ -1,0 +1,1 @@
+## 为了方便，UI管理页面使用[UI设计文档](https://github.com/sysu-change/Dashboard/blob/master/design/UI.md)
