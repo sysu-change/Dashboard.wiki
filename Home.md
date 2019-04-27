@@ -17,7 +17,8 @@
  - 关于整个项目，架构师还需要填写[8.2 REST API 设计规范](https://github.com/sysu-change/Dashboard/blob/master/specification/API_specification.md)
 
 ### UI
- - UI设计师推荐使用[xiaopiu](https://www.xiaopiu.com)辅助UI设计。   
+ - 架构师在完成任务时，还需要将相应的资料，图表填写在[UI文档](https://github.com/sysu-change/Dashboard/blob/master/design/UI.md)中
+ - 推荐使用[xiaopiu](https://www.xiaopiu.com)辅助UI设计。   
  
 ### 测试
  - 测试人员的测试用例和计划需要发布在[wiki-测试管理](https://github.com/sysu-change/Dashboard/wiki/%E6%B5%8B%E8%AF%95%E7%AE%A1%E7%90%86)（测试的设计模板可以参考[eolinker](https://www.eolinker.com)上的样例）。  
