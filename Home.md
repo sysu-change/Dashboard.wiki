@@ -1,27 +1,27 @@
 ## 项目指导
 ### 所有人
- - 项目经理在[看板](https://github.com/orgs/sysu-change/projects)发布任务（当然群里面也会通知），主要发布给UI设计师，产品经理，前后端架构师。
+ - 项目经理在[看板](https://github.com/orgs/sysu-change/projects)发布任务（当然群里面也会通知），主要发布给UI设计师，产品经理，前后端架构师
  - 当完成某些任务或取得进展，可以写在看板上，参考[往届项目看板](https://github.com/orgs/rookies-sysu/projects?query=is%3Aclosed)  
  - 需要在[X4](https://github.com/sysu-change/Dashboard/tree/master/record_documents)中写一点技术报告（自己创建md文件push上去），在[X5](https://github.com/sysu-change/Dashboard/tree/master/record_documents)中写个人的final report，另外还需要在[X3 auditing-records](https://github.com/sysu-change/Dashboard/blob/master/record_documents/auditing_records.md)中写下审计记录（审计其他同学的项目，并在该项目中提交审计的issue，具体见[这里](https://sysu-swsad.github.io/dashboard/x3-auditing)）  
 
  - 填写文档时有疑惑的地方，可参考[往年优秀项目](https://sysu-swsad.github.io/swad-guide/00-project-intro)以及[项目模板](https://sysu-swsad.github.io/dashboard/)中的要求   
 
 ### 产品经理   
- - 产品经理根据任务，设计产品，用例，领域，状态，功能模型（辅助工具还在寻找中），发布在[wiki-需求管理](https://github.com/sysu-change/Dashboard/wiki/%E9%9C%80%E6%B1%82%E7%AE%A1%E7%90%86)上。
+ - 产品经理根据任务，设计产品，用例，领域，状态，功能模型（辅助工具还在寻找中），发布在[wiki-需求管理](https://github.com/sysu-change/Dashboard/wiki/%E9%9C%80%E6%B1%82%E7%AE%A1%E7%90%86)上
  - 产品经理在完成任务时，还需要将相应的资料，图表填写在需求规格说明书中，具体包括[6.1 Usecase Diagram（用例图）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Usecase_Diagram.md)，[6.2 Use Cases（用例+活动图）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Use_Cases.md)，[6.3 Domain Model（状态模型）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Domain_Model.md)，[6.4 State Model（状态模型）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/State_Model.md)，[6.5 System Sequence Diagram（功能模型）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/System_Sequence_Diagram.md)，[6.6 Supplementary Requirements（补充需求）](https://github.com/sysu-change/Dashboard/blob/master/Requirement/Supplementary_Requirements.md)  
  - 关于整个项目，产品经理还需要填写[3 Investigation（项目前期调研/竞品分析）](https://github.com/sysu-change/Dashboard/blob/master/project/investigation.md)，[4 Vision（项目愿景）](https://github.com/sysu-change/Dashboard/blob/master/project/vision.md)，[5 Product Backlog （产品特性库）](https://github.com/sysu-change/Dashboard/blob/master/project/product_baccklog.md)
 
 ### 架构师
- - 架构师拿到任务后，需要细化任务，然后在小组里分配任务（在分配给程序员任务时，也需要写在[看板](https://github.com/orgs/sysu-change/projects)上面），架构师根据产品经理设计的用例，设计出类，api和数据库（辅助工具还在寻找中），api的添加，数据库的修改需要体现在[eolinker](https://www.eolinker.com)上面。设计的架构需要发布在[wiki-架构管理](https://github.com/sysu-change/Dashboard/wiki/%E6%9E%B6%E6%9E%84%E7%AE%A1%E7%90%86)上。
+ - 架构师拿到任务后，需要细化任务，然后在小组里分配任务（在分配给程序员任务时，也需要写在[看板](https://github.com/orgs/sysu-change/projects)上面），架构师根据产品经理设计的用例，设计出类，api和数据库（辅助工具还在寻找中），api的添加，数据库的修改需要体现在[eolinker](https://www.eolinker.com)上面。设计的架构需要发布在[wiki-架构管理](https://github.com/sysu-change/Dashboard/wiki/%E6%9E%B6%E6%9E%84%E7%AE%A1%E7%90%86)上
  - 架构师在完成任务时，还需要将相应的资料，图表填写在设计说明书等文档中，具体包括[7.2 Database design（数据库设计）](https://github.com/sysu-change/Dashboard/blob/master/design/Database.md)，[7.3 Interface API design（接口 API 设计）](https://github.com/sysu-change/Dashboard/blob/master/design/API.md)，[7.4 Architecture design（架构设计）](https://github.com/sysu-change/Dashboard/blob/master/design/Architecture.md)，[7.5 Usecase design（用例设计）](https://github.com/sysu-change/Dashboard/blob/master/design/Usecase.md)，[8.3 架构设计、详细设计（BCE方法）到应用程序框架映射指南](https://github.com/sysu-change/Dashboard/blob/master/specification/BCE.md)，[8.4 部署说明](https://github.com/sysu-change/Dashboard/blob/master/specification/deploy.md)  
  - 关于整个项目，架构师还需要填写[8.2 REST API 设计规范](https://github.com/sysu-change/Dashboard/blob/master/specification/API_specification.md)
 
 ### UI
  - 架构师在完成任务时，还需要将相应的资料，图表填写在[UI文档](https://github.com/sysu-change/Dashboard/blob/master/design/UI.md)中
- - 推荐使用[xiaopiu](https://www.xiaopiu.com)辅助UI设计。   
+ - 推荐使用[xiaopiu](https://www.xiaopiu.com)辅助UI设计   
  
 ### 测试
- - 测试人员的测试用例和计划需要发布在[wiki-测试管理](https://github.com/sysu-change/Dashboard/wiki/%E6%B5%8B%E8%AF%95%E7%AE%A1%E7%90%86)（测试的设计模板可以参考[eolinker](https://www.eolinker.com)上的样例）。  
+ - 测试人员的测试用例和计划需要发布在[wiki-测试管理](https://github.com/sysu-change/Dashboard/wiki/%E6%B5%8B%E8%AF%95%E7%AE%A1%E7%90%86)（测试的设计模板可以参考[eolinker](https://www.eolinker.com)上的样例）  
 
 
 ## 参考
