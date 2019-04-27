@@ -17,8 +17,8 @@ UI设计师推荐使用[xiaopiu](https://www.xiaopiu.com)辅助UI设计。
 ### 项目组织与管理工具与经验
 ### 原型设计与构建
 ### 需求分析
-~~[案例 2018 需求分析的思路转变](https://blog.csdn.net/qq_34112279/article/details/80954526)~~(作者已删除)
-[备份](需求思路的转变.md)
+~~[案例 2018 需求分析的思路转变](https://blog.csdn.net/qq_34112279/article/details/80954526)~~(作者已删除)  
+[备份](https://github.com/sysu-change/Dashboard/blob/master/help/%E9%9C%80%E6%B1%82%E6%80%9D%E8%B7%AF%E7%9A%84%E8%BD%AC%E5%8F%98.md)
 ### 架构设计与模式
 ### 表现层设计技术（VUE等 js 技术）
 ### 服务层设计技术（Web，REST，gRPC 等技术）
