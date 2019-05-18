@@ -3,6 +3,8 @@
  - wiki是在开发阶段着重使用的资料，主要用于开发者之间进行沟通，所用图表，语言不必太严格化（比如需求描述中，最开始的形式可以灵活一点）    
  - 当然wiki和文档在内容上面，会有很多重合。不过有些内容文档化的语言/图表更加易于理解和开发，所以wiki上有些链接上只是一个传送门，比如api管理，UI管理
 
+[Lack List](https://github.com/sysu-change/Dashboard/wiki/Lack-List)
+
 ## 项目指导
 ### 所有人
  - 项目经理在[看板](https://github.com/orgs/sysu-change/projects)发布任务（当然群里面也会通知），主要发布给UI设计师，产品经理，前后端架构师
