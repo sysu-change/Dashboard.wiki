@@ -44,7 +44,7 @@
 
 ## 参考
 [别人的项目](https://shimo.im/sheets/tDtyTJC1uCM31pyy/MODOC)  
-[往年优秀项目](https://sysu-swsad.github.io/swad-guide/00-project-intro)  
+[往年优秀项目](https://sysu-swsad.github.io/swad-guide/00-project-intro#5%E5%BE%80%E5%B1%8A%E4%BC%98%E7%A7%80%E4%BD%9C%E5%93%81)  
 [项目模板](https://sysu-swsad.github.io/dashboard/)
 
 
